@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260716-05-1ab63ad"}');</script><script src="/_sdk/f432b76fb310b513.telemetry_sdk.js" integrity="sha512-9FJQ55EKmmqhyyik8BhrMVfm0+iYYfb8uOlRsjtkxJMEI97qOVEI4PnHohDjQAtvAep0IOEpdQ64eki0sz62ug=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freeman Couture — Tailored Excellence</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #121512;
+      --charcoal: #1d211d;
+      --cream: #f4efe4;
+      --gold: #c9a55a;
+      --green: #607553;
+      --muted: #b9b2a6;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      width: 100%;
+      font-family: "DM Sans", sans-serif;
+      color: var(--cream);
+      background: var(--ink);
+      overflow-x: hidden;
+    }
+
+    .display-face { font-family: "Playfair Display", serif; }
+    .page-shell { width: 100%; overflow: hidden; }
+    .fine-rule { height: 1px; background: rgba(244,239,228,.22); }
+    .eyebrow {
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      font-size: .7rem;
+      font-weight: 700;
+    }
+
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .24;
+      filter: saturate(.7) contrast(1.05);
+      transform: scale(1.04);
+      animation: slowZoom 16s ease-out forwards;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(10,12,10,.95) 0%, rgba(10,12,10,.76) 48%, rgba(10,12,10,.28) 100%);
+    }
+
+    .hero-accent {
+      position: absolute;
+      width: 34rem;
+      height: 34rem;
+      right: -12rem;
+      bottom: -18rem;
+      border-radius: 999px;
+      background: radial-gradient(circle, rgba(96,117,83,.48), rgba(96,117,83,0) 67%);
+      pointer-events: none;
+    }
+
+    .gold-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      transition: color .25s ease;
+    }
+    .gold-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -.35rem;
+      width: 100%;
+      height: 1px;
+      background: currentColor;
+      transform: scaleX(.35);
+      transform-origin: left;
+      transition: transform .25s ease;
+    }
+    .gold-link:hover::after, .gold-link:focus-visible::after { transform: scaleX(1); }
+
+    .nav-link { transition: color .2s ease; }
+    .nav-link:hover, .nav-link:focus-visible { color: var(--gold); }
+
+    .collection-card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(244,239,228,.13);
+      background: rgba(255,255,255,.025);
+      transition: transform .3s ease, border-color .3s ease, background .3s ease;
+    }
+    .collection-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(201,165,90,.72);
+      background: rgba(255,255,255,.055);
+    }
+
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      background: #232823;
+      border: 1px solid rgba(244,239,228,.15);
+      isolation: isolate;
+    }
+    .gallery-card img {
+      transition: transform .6s cubic-bezier(.2,.75,.2,1), filter .6s ease;
+    }
+    .gallery-card:hover img, .gallery-card:focus-within img {
+      transform: scale(1.06);
+      filter: brightness(.76);
+    }
+    .gallery-caption {
+      position: absolute;
+      inset: auto 0 0;
+      padding: 1.25rem;
+      background: linear-gradient(to top, rgba(10,12,10,.94), transparent);
+      transform: translateY(.2rem);
+      transition: transform .3s ease;
+    }
+    .gallery-card:hover .gallery-caption { transform: translateY(0); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: rise .75s ease forwards;
+    }
+    .d1 { animation-delay: .08s; }
+    .d2 { animation-delay: .17s; }
+    .d3 { animation-delay: .26s; }
+
+    .menu-panel { display: none; }
+    .menu-panel.is-open { display: block; }
+
+    @keyframes rise { to { opacity: 1; transform: translateY(0); } }
+    @keyframes slowZoom { to { transform: scale(1.12); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+  <script src="/_sdk/e3937a0574eb2d69.data_sdk.js" type="text/javascript" integrity="sha512-xbp/ACqEQy1aDxYMtXTrR3y5MUbzxuggRR/9sD48Gl4VhLMMCiAHsxMaFV6DTdeBpR6ymF+t2zhPKYkWM3+Jfw=="></script>
+  <script src="/_sdk/9432170dbd2ae0df.resizing_sdk.js" type="text/javascript" integrity="sha512-FeT+58sb1f9ejWPWFjCbJvTT+SDwGV+ngrHUnlO7TWEOoqwOLj6p256kO3vOL7DIWl1cIgrobiof8v2bOigwPg=="></script>
+ </head>
+ <body data-template-id="__page-root" style="background: rgb(18, 21, 18);">
+  <div class="page-shell">
+   <header class="absolute top-0 z-20 w-full">
+    <div class="mx-auto flex w-full max-w-7xl items-center justify-between px-6 py-6 lg:px-10">
+     <a href="#home" class="flex items-center gap-3 no-underline text-inherit" aria-label="Freeman Couture home"> <img data-template-id="brand-logo" class="canva-image h-12 w-auto object-contain" loading="lazy" src="canva://MAHECWUIMFw/1" alt="Freeman Couture Logo"> <span data-template-id="brand-name" class="canva-text display-face text-lg tracking-[0.12em] hidden sm:inline" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">FREEMAN COUTURE</span> </a>
+     <nav class="hidden items-center gap-7 md:flex" aria-label="Primary navigation">
+      <a data-template-id="nav-home" class="canva-link nav-link text-xs font-semibold uppercase tracking-[0.15em]" href="#home" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Home</a> <a data-template-id="nav-about" class="canva-link nav-link text-xs font-semibold uppercase tracking-[0.15em]" href="#about" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">About</a> <a data-template-id="nav-collections" class="canva-link nav-link text-xs font-semibold uppercase tracking-[0.15em]" href="#collections" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Collections</a> <a data-template-id="nav-gallery" class="canva-link nav-link text-xs font-semibold uppercase tracking-[0.15em]" href="#gallery" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Gallery</a> <a data-template-id="nav-contact" class="canva-link nav-link text-xs font-semibold uppercase tracking-[0.15em]" href="#contact" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Contact</a>
+     </nav><button id="menu-toggle" type="button" class="rounded-full border border-white/25 p-2 text-[#f4efe4] transition hover:border-[#c9a55a] hover:text-[#c9a55a] focus:outline-none focus:ring-2 focus:ring-[#c9a55a] md:hidden" aria-controls="mobile-menu" aria-expanded="false"> <i data-lucide="menu" aria-hidden="true" style="width:20px;height:20px"></i> <span class="sr-only">Open navigation menu</span> </button>
+    </div>
+    <nav id="mobile-menu" class="menu-panel mx-5 border border-white/15 bg-[#151915]/95 p-5 shadow-2xl backdrop-blur md:hidden" aria-label="Mobile navigation">
+     <div class="flex flex-col gap-4">
+      <a data-template-id="mobile-nav-home" class="canva-link nav-link text-sm font-semibold uppercase tracking-[0.15em]" href="#home" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Home</a> <a data-template-id="mobile-nav-about" class="canva-link nav-link text-sm font-semibold uppercase tracking-[0.15em]" href="#about" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">About</a> <a data-template-id="mobile-nav-collections" class="canva-link nav-link text-sm font-semibold uppercase tracking-[0.15em]" href="#collections" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Collections</a> <a data-template-id="mobile-nav-gallery" class="canva-link nav-link text-sm font-semibold uppercase tracking-[0.15em]" href="#gallery" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Gallery</a> <a data-template-id="mobile-nav-contact" class="canva-link nav-link text-sm font-semibold uppercase tracking-[0.15em]" href="#contact" style="color: rgb(244, 239, 228); font-weight: 600; font-style: normal; font-size: 16px;">Contact</a>
+     </div>
+    </nav>
+   </header>
+   <main>
+    <section id="home" class="relative flex min-h-[calc(92*min(var(--vh,1vh),1vh))] items-end overflow-hidden border-b border-white/10">
+     <img data-template-id="hero-image" class="canva-image hero-photo" loading="lazy" src="https://images.pexels.com/photos/7946640/pexels-photo-7946640.jpeg" alt="Detailed close-up view of black satin fabric showcasing its soft and textured surface.">
+     <div class="hero-overlay"></div>
+     <div class="hero-accent"></div>
+     <div class="relative z-10 mx-auto w-full max-w-7xl px-6 pb-16 pt-36 lg:px-10 lg:pb-24">
+      <div class="max-w-3xl">
+       <p data-template-id="hero-eyebrow" class="canva-text eyebrow reveal text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">African Mens wear, Precisely Tailored</p>
+       <h1 data-template-id="hero-title" class="canva-text display-face reveal d1 mt-5 max-w-3xl text-5xl leading-[1.02] sm:text-6xl lg:text-7xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 32px; letter-spacing: -0.03rem; line-height: 1;">Refined presence. Tailored without compromise.</h1>
+       <p data-template-id="hero-description" class="canva-text reveal d2 mt-7 max-w-xl text-base leading-7 text-[#e1dacd] sm:text-lg" style="color: rgb(225, 218, 205); font-weight: 400; font-style: normal; font-size: 18px; line-height: 1.6;">Freeman Couture creates distinguished men's wear where African elegance, modern form, and impeccable finishing meet.</p>
+       <div class="reveal d3 mt-9 flex flex-wrap gap-4">
+        <a data-template-id="hero-shop-button" class="canva-button inline-flex items-center gap-2 bg-[#c9a55a] px-6 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-[#131713] transition hover:bg-[#ddbd78] focus:outline-none focus:ring-2 focus:ring-[#f4efe4]" href="#collections" style="background: rgb(201, 165, 90); color: rgb(19, 23, 19); font-weight: 700; font-style: normal; font-size: 16px;">Shop Collection</a> <a data-template-id="hero-fitting-button" class="canva-button inline-flex items-center gap-2 border border-[#f4efe4]/70 px-6 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-[#f4efe4] transition hover:border-[#c9a55a] hover:text-[#c9a55a] focus:outline-none focus:ring-2 focus:ring-[#c9a55a]" href="#contact" style="background: transparent; color: rgb(244, 239, 228); font-weight: 700; font-style: normal; font-size: 16px;">Book a Fitting</a>
+       </div>
+      </div>
+      <div class="mt-16 flex items-center gap-4 text-xs uppercase tracking-[.16em] text-[#b9b2a6]">
+       <span class="h-px w-10 bg-[#c9a55a]"></span> <span data-template-id="hero-note" class="canva-text" style="color: rgb(185, 178, 166); font-weight: 600; font-style: normal; font-size: 16px;">Made for the man who arrives with intention.</span>
+      </div>
+     </div>
+    </section>
+    <section id="about" class="bg-[#f4efe4] py-20 text-[#171a17] lg:py-28">
+     <div class="mx-auto grid w-full max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-20 lg:px-10">
+      <div class="relative">
+       <div class="absolute -left-3 -top-3 h-28 w-28 border-l border-t border-[#c9a55a]"></div><img data-template-id="about-image" class="canva-image relative block h-[28rem] w-full object-cover grayscale-[15%] sm:h-[34rem]" loading="lazy" src="https://images.pexels.com/photos/9850081/pexels-photo-9850081.jpeg" alt="Bespoke Black tailor carefully sewing a garment at his workbench in a sunlit fashion workshop.">
+      </div>
+      <div>
+       <p data-template-id="about-eyebrow" class="canva-text eyebrow text-[#607553]" style="color: rgb(96, 117, 83); font-weight: 700; font-style: normal; font-size: 16px;">The Freeman Standard</p>
+       <h2 data-template-id="about-title" class="canva-text display-face mt-5 max-w-xl text-4xl leading-tight sm:text-5xl" style="color: rgb(23, 26, 23); font-weight: 500; font-style: normal; font-size: 24px; letter-spacing: -0.02rem;">Crafted for distinction. Rooted in culture.</h2>
+       <div class="mt-7 h-px w-20 bg-[#c9a55a]"></div>
+       <p data-template-id="about-copy-one" class="canva-text mt-7 max-w-xl text-base leading-8 text-[#424940]" style="color: rgb(66, 73, 64); font-weight: 400; font-style: normal; font-size: 17px; line-height: 1.7;">Freeman Couture is a men's wear house shaped by the quiet confidence of African elegance. Every garment begins with a careful conversation about fit, occasion, character, and the way you want to be remembered.</p>
+       <p data-template-id="about-copy-two" class="canva-text mt-5 max-w-xl text-base leading-8 text-[#424940]" style="color: rgb(66, 73, 64); font-weight: 400; font-style: normal; font-size: 17px; line-height: 1.7;">From ceremonial native sets to contemporary tailoring, we bring together considered fabrics, disciplined construction, and details that speak before you do.</p><a data-template-id="about-link" class="canva-link gold-link mt-8 text-sm font-bold uppercase tracking-[0.13em] text-[#516547] focus:outline-none focus:ring-2 focus:ring-[#516547]" href="#gallery" style="color: rgb(81, 101, 71); font-weight: 700; font-style: normal; font-size: 16px;">View the showcase</a>
+      </div>
+     </div>
+    </section>
+    <section id="collections" class="bg-[#1b201b] py-20 lg:py-28">
+     <div class="mx-auto w-full max-w-7xl px-6 lg:px-10">
+      <div class="grid items-end gap-6 md:grid-cols-2">
+       <div>
+        <p data-template-id="collections-eyebrow" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">The Collection</p>
+        <h2 data-template-id="collections-title" class="canva-text display-face mt-4 max-w-2xl text-4xl leading-tight sm:text-5xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 24px; letter-spacing: -0.02rem;">A wardrobe with a point of view.</h2>
+       </div>
+       <p data-template-id="collections-intro" class="canva-text max-w-lg text-base leading-7 text-[#c7c1b6] md:justify-self-end" style="color: rgb(199, 193, 182); font-weight: 400; font-style: normal; font-size: 16px; line-height: 1.6;">From ceremonial presence to weekday polish, each Freeman Couture category is built for ease, authority, and enduring style.</p>
+      </div>
+      <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+       <article data-template-id="collection-native-card" class="canva-card collection-card p-6" style="background: rgb(34, 40, 34);">
+        <span class="text-xs font-bold tracking-[.16em] text-[#c9a55a]">01</span>
+        <h3 data-template-id="collection-native-title" class="canva-text display-face mt-10 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Native Wears</h3>
+        <p data-template-id="collection-native-copy" class="canva-text mt-4 text-sm leading-6 text-[#c7c1b6]" style="color: rgb(199, 193, 182); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Graceful silhouettes with rich texture, designed to honour tradition with a modern, assured finish.</p>
+       </article>
+       <article data-template-id="collection-senator-card" class="canva-card collection-card p-6" style="background: rgb(34, 40, 34);">
+        <span class="text-xs font-bold tracking-[.16em] text-[#c9a55a]">02</span>
+        <h3 data-template-id="collection-senator-title" class="canva-text display-face mt-10 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Senator Styles</h3>
+        <p data-template-id="collection-senator-copy" class="canva-text mt-4 text-sm leading-6 text-[#c7c1b6]" style="color: rgb(199, 193, 182); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Clean lines, crisp structure, and elevated detail for occasions that call for confident presence.</p>
+       </article>
+       <article data-template-id="collection-suits-card" class="canva-card collection-card p-6" style="background: rgb(34, 40, 34);">
+        <span class="text-xs font-bold tracking-[.16em] text-[#c9a55a]">03</span>
+        <h3 data-template-id="collection-suits-title" class="canva-text display-face mt-10 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Suits</h3>
+        <p data-template-id="collection-suits-copy" class="canva-text mt-4 text-sm leading-6 text-[#c7c1b6]" style="color: rgb(199, 193, 182); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Bespoke suiting that sharpens your silhouette and carries you from boardroom to celebration.</p>
+       </article>
+       <article data-template-id="collection-polos-card" class="canva-card collection-card p-6" style="background: rgb(34, 40, 34);">
+        <span class="text-xs font-bold tracking-[.16em] text-[#c9a55a]">04</span>
+        <h3 data-template-id="collection-polos-title" class="canva-text display-face mt-10 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Polos</h3>
+        <p data-template-id="collection-polos-copy" class="canva-text mt-4 text-sm leading-6 text-[#c7c1b6]" style="color: rgb(199, 193, 182); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Relaxed refinement in premium fabrics easy to wear, difficult to overlook.</p>
+       </article>
+       <article data-template-id="collection-joggers-card" class="canva-card collection-card p-6" style="background: rgb(34, 40, 34);">
+        <span class="text-xs font-bold tracking-[.16em] text-[#c9a55a]">05</span>
+        <h3 data-template-id="collection-joggers-title" class="canva-text display-face mt-10 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Joggers</h3>
+        <p data-template-id="collection-joggers-copy" class="canva-text mt-4 text-sm leading-6 text-[#c7c1b6]" style="color: rgb(199, 193, 182); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Contemporary comfort with a tailored edge for men and women who take style beyond formal wear.</p>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section id="gallery" class="bg-[#121512] py-20 lg:py-28">
+     <div class="mx-auto w-full max-w-7xl px-6 lg:px-10">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+       <div>
+        <p data-template-id="gallery-eyebrow" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">Selected Works</p>
+        <h2 data-template-id="gallery-title" class="canva-text display-face mt-4 text-4xl sm:text-5xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 24px;">The Freeman edit.</h2>
+       </div>
+       <p data-template-id="gallery-intro" class="canva-text max-w-md text-base leading-7 text-[#b9b2a6]" style="color: rgb(185, 178, 166); font-weight: 400; font-style: normal; font-size: 16px; line-height: 1.6;">A study in texture, proportion, and deliberate detailing pieces created to hold their presence.</p>
+      </div>
+      <div class="mt-12 grid auto-rows-[245px] gap-4 sm:grid-cols-2 lg:grid-cols-12 lg:auto-rows-[220px]">
+       <article class="gallery-card lg:col-span-5 lg:row-span-2">
+        <img data-template-id="gallery-image-one" class="canva-image h-full w-full object-cover" loading="lazy" src="canva://MAHPlABG58g/1" alt="Deep green tailored native shirt with gold button and pocket detailing.">
+        <div class="gallery-caption">
+         <p data-template-id="gallery-one-label" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">Signature Native</p>
+         <h3 data-template-id="gallery-one-title" class="canva-text display-face mt-2 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Emerald Detail</h3>
+        </div>
+       </article>
+       <article class="gallery-card lg:col-span-3 lg:row-span-2">
+        <img data-template-id="gallery-image-two" class="canva-image h-full w-full object-cover" loading="lazy" src="canva://MAHPlBt8VAs/1" alt="Blush pink senator-style tunic on a tailoring mannequin with woven cuff detail.">
+        <div class="gallery-caption">
+         <p data-template-id="gallery-two-label" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">Senator Style</p>
+         <h3 data-template-id="gallery-two-title" class="canva-text display-face mt-2 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Soft Authority</h3>
+        </div>
+       </article>
+       <article class="gallery-card lg:col-span-4">
+        <img data-template-id="gallery-image-three" class="canva-image h-full w-full object-cover" loading="lazy" src="canva://MAHPlEXI6vQ/1" alt="Charcoal layered native outfit displayed on a mannequin.">
+        <div class="gallery-caption">
+         <p data-template-id="gallery-three-label" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">Formal Native</p>
+         <h3 data-template-id="gallery-three-title" class="canva-text display-face mt-2 text-xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Monochrome Poise</h3>
+        </div>
+       </article>
+       <article class="gallery-card lg:col-span-2">
+        <img data-template-id="gallery-image-four" class="canva-image h-full w-full object-cover" loading="lazy" src="canva://MAHPlKfjs8E/1" alt="Forest green native tunic with subtle tailored panel detailing on a mannequin.">
+        <div class="gallery-caption">
+         <p data-template-id="gallery-four-label" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">Craft Detail</p>
+         <h3 data-template-id="gallery-four-title" class="canva-text display-face mt-2 text-xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Forest Form</h3>
+        </div>
+       </article>
+       <article class="gallery-card lg:col-span-2">
+        <img data-template-id="gallery-image-five" class="canva-image h-full w-full object-cover" loading="lazy" src="canva://MAHPlJoCD4c/1" alt="Sage green native tunic with a diamond-textured embroidered front panel.">
+        <div class="gallery-caption">
+         <p data-template-id="gallery-five-label" class="canva-text eyebrow text-[#c9a55a]" style="color: rgb(201, 165, 90); font-weight: 700; font-style: normal; font-size: 16px;">Textured Finish</p>
+         <h3 data-template-id="gallery-five-title" class="canva-text display-face mt-2 text-xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Sage Statement</h3>
+        </div>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section class="border-y border-white/10 bg-[#263126] py-20 lg:py-24">
+     <div class="mx-auto w-full max-w-7xl px-6 lg:px-10">
+      <div class="grid gap-10 lg:grid-cols-[.8fr_2fr]">
+       <div>
+        <p data-template-id="why-eyebrow" class="canva-text eyebrow text-[#d9bb7d]" style="color: rgb(217, 187, 125); font-weight: 700; font-style: normal; font-size: 16px;">Why Freeman</p>
+        <h2 data-template-id="why-title" class="canva-text display-face mt-4 text-4xl leading-tight" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 24px; letter-spacing: -0.02rem;">The details define the man.</h2>
+       </div>
+       <div class="grid gap-x-10 gap-y-9 sm:grid-cols-2">
+        <div>
+         <span class="text-[#c9a55a]">01</span>
+         <h3 data-template-id="why-fit-title" class="canva-text display-face mt-3 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Custom Fit</h3>
+         <p data-template-id="why-fit-copy" class="canva-text mt-2 text-sm leading-6 text-[#d9d4c8]" style="color: rgb(217, 212, 200); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Measured for your proportions and finished for effortless confidence.</p>
+        </div>
+        <div>
+         <span class="text-[#c9a55a]">02</span>
+         <h3 data-template-id="why-finish-title" class="canva-text display-face mt-3 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Quality Finishing</h3>
+         <p data-template-id="why-finish-copy" class="canva-text mt-2 text-sm leading-6 text-[#d9d4c8]" style="color: rgb(217, 212, 200); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Clean seams, considered trims, and a standard of construction you can feel.</p>
+        </div>
+        <div>
+         <span class="text-[#c9a55a]">03</span>
+         <h3 data-template-id="why-style-title" class="canva-text display-face mt-3 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Bold Style</h3>
+         <p data-template-id="why-style-copy" class="canva-text mt-2 text-sm leading-6 text-[#d9d4c8]" style="color: rgb(217, 212, 200); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">Distinctive pieces shaped by confidence, not passing trends.</p>
+        </div>
+        <div>
+         <span class="text-[#c9a55a]">04</span>
+         <h3 data-template-id="why-pride-title" class="canva-text display-face mt-3 text-2xl" style="color: rgb(244, 239, 228); font-weight: 500; font-style: normal; font-size: 19px;">Cultural Pride</h3>
+         <p data-template-id="why-pride-copy" class="canva-text mt-2 text-sm leading-6 text-[#d9d4c8]" style="color: rgb(217, 212, 200); font-weight: 400; font-style: normal; font-size: 14px; line-height: 1.6;">African heritage interpreted with the timeless restraint of contemporary tailoring.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="contact" class="relative overflow-hidden bg-[#f4efe4] py-24 text-[#181b18] lg:py-32">
+     <div class="absolute right-0 top-0 h-72 w-72 rounded-full bg-[#d9c28f]/35 blur-3xl"></div>
+     <div class="relative mx-auto w-full max-w-4xl px-6 text-center lg:px-10">
+      <p data-template-id="contact-eyebrow" class="canva-text eyebrow text-[#607553]" style="color: rgb(96, 117, 83); font-weight: 700; font-style: normal; font-size: 16px;">Begin Your Piece</p>
+      <h2 data-template-id="contact-title" class="canva-text display-face mt-5 text-4xl leading-tight sm:text-5xl lg:text-6xl" style="color: rgb(24, 27, 24); font-weight: 500; font-style: normal; font-size: 24px; letter-spacing: -0.025rem;">Dress with purpose. Arrive with presence.</h2>
+      <p data-template-id="contact-copy" class="canva-text mx-auto mt-6 max-w-2xl text-base leading-8 text-[#495048]" style="color: rgb(73, 80, 72); font-weight: 400; font-style: normal; font-size: 17px; line-height: 1.7;">Ready for a made-to-measure wardrobe or a statement piece for your next occasion? Send Freeman Couture a message and let us shape your next signature look.</p>
+      <div class="mt-9 flex flex-wrap justify-center gap-4"><a data-template-id="contact-whatsapp" class="canva-button inline-flex items-center gap-3 bg-[#25d366] px-6 py-3.5 text-sm font-bold uppercase tracking-[.13em] text-white transition hover:bg-[#128c7e] focus:outline-none focus:ring-2 focus:ring-[#128c7e] focus:ring-offset-2" href="https://wa.me/2349130557850?text=Hello%20Freeman%20Couture%2C%20I%20would%20like%20to%20place%20an%20order%20or%20book%20a%20fitting." target="_blank" rel="noopener noreferrer" style="background: rgb(37, 211, 102); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Chat on WhatsApp</a> <a data-template-id="contact-call" class="canva-button inline-flex items-center gap-3 bg-[#182019] px-6 py-3.5 text-sm font-bold uppercase tracking-[.13em] text-[#f4efe4] transition hover:bg-[#607553] focus:outline-none focus:ring-2 focus:ring-[#182019]" href="tel:+2349130557850" style="background: rgb(24, 32, 25); color: rgb(244, 239, 228); font-weight: 700; font-style: normal; font-size: 16px;">Call Us (+234 913 055 7850)</a> <a data-template-id="contact-button" class="canva-button inline-flex items-center gap-3 border border-[#182019]/40 px-6 py-3.5 text-sm font-bold uppercase tracking-[.13em] text-[#182019] transition hover:bg-[#182019] hover:text-[#f4efe4] focus:outline-none focus:ring-2 focus:ring-[#182019] focus:ring-offset-2" href="mailto:freemancouture@example.com?subject=Freeman%20Couture%20Fitting%20Enquiry" target="_blank" rel="noopener noreferrer" style="background: rgb(24, 32, 25); color: rgb(244, 239, 228); font-weight: 700; font-style: normal; font-size: 16px;">Message Freeman Couture</a>
+      </div>
+      <div class="mx-auto mt-14 max-w-2xl border-t border-[#182019]/20 pt-7">
+       <div class="mb-6 flex justify-center"><img data-template-id="brand-logo-footer" class="canva-image h-16 w-auto object-contain" loading="lazy" src="canva://MAHECWUIMFw/1" alt="Freeman Couture Logo Footer">
+       </div>
+       <p data-template-id="contact-closing" class="canva-text display-face text-2xl italic text-[#364334]" style="color: rgb(54, 67, 52); font-weight: 500; font-style: italic; font-size: 16px;">Freeman Couture — distinction, tailored.</p>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer class="bg-[#101210] py-8">
+    <div class="mx-auto flex w-full max-w-7xl flex-col justify-between gap-3 px-6 text-xs uppercase tracking-[.14em] text-[#8e918b] sm:flex-row lg:px-10">
+     <p data-template-id="footer-copy" class="canva-text" style="color: rgb(142, 145, 139); font-weight: 600; font-style: normal; font-size: 16px;">© 2026 Freeman Couture</p>
+     <p data-template-id="footer-tagline" class="canva-text" style="color: rgb(142, 145, 139); font-weight: 600; font-style: normal; font-size: 16px;">African elegance, tailored for now.</p>
+    </div>
+   </footer>
+  </div>
+  <script src="/_sdk/b19ec5e9a6bcccbf.editing_sdk.js" integrity="sha512-zBJgQuXCQdyGFqXgZwfp8p9NowwbyuWhOK/NGHf9nps+IMSAyeeSyv3qhtfcnKWA9sWownxUevRqEhsjnjL55w=="></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+
+      const menuButton = document.getElementById("menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuButton.addEventListener("click", () => {
+        const isOpen = mobileMenu.classList.toggle("is-open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        const icon = menuButton.querySelector("svg");
+        if (icon) {
+          icon.outerHTML = isOpen
+            ? '<i data-lucide="x" aria-hidden="true" style="width:20px;height:20px"></i>'
+            : '<i data-lucide="menu" aria-hidden="true" style="width:20px;height:20px"></i>';
+          lucide.createIcons();
+        }
+      });
+
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.remove("is-open");
+          menuButton.setAttribute("aria-expanded", "false");
+        });
+      });
+    });
+  </script>
+ 
+</body></html>
